@@ -9,6 +9,7 @@
 #           └── Title.mp3
 #
 # Todo: Add .csv file support with argparse
+# Todo: add a simple web UI
 
 import re
 import shutil
